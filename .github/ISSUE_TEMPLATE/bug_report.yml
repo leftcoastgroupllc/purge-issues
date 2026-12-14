@@ -1,0 +1,60 @@
+name: Report a bug
+description: Something in Purge isn't working as expected.
+title: "[Bug] "
+labels: [bug, triage]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping make Purge better. **Please don't include names, emails, phone numbers or websites visited.** This page is public.
+  - type: dropdown
+    id: area
+    attributes:
+      label: What's affected?
+      options:
+        - A site or app that should work is blocked (work, school, church…)
+        - A site that should be blocked isn't
+        - Partner alerts (email, text, push)
+        - Setup / onboarding
+        - Internet stopped working or is slow
+        - Battery
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: input
+    id: site
+    attributes:
+      label: Work/school site or app involved (if any)
+      description: e.g. "Microsoft Teams" or "login.example-school.edu". Only for things that should work.
+  - type: dropdown
+    id: device
+    attributes:
+      label: Device
+      options: [iPhone, iPad, Mac, Android phone, Android tablet]
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: iOS / iPadOS / macOS / Android version
+      placeholder: "e.g. iOS 27.1 or Android 15"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Purge version
+      description: Shown in Settings → Help & feedback.
+      placeholder: "e.g. 1.0.0 (12)"
+  - type: dropdown
+    id: filter
+    attributes:
+      label: Filter provider
+      options: [CleanBrowsing Adult, CleanBrowsing Family, Cloudflare for Families, OpenDNS FamilyShield, AdGuard Family, Mullvad Family, Not sure]
