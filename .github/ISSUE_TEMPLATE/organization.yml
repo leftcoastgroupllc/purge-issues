@@ -1,0 +1,35 @@
+name: Organization partnership
+description: Recommend Purge to your congregation, school or ministry, or ask about an organization code.
+title: "[Organization] "
+labels: [organization]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Organizations can get an **organization code**. Members enter it during setup and get your recommended filter settings and welcome message. Please give only the organization's public details here. We'll follow up privately.
+  - type: input
+    id: org
+    attributes:
+      label: Organization name
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Type
+      options: [Church, Mosque, Synagogue, Temple, School / university, Recovery ministry or counseling practice, Other]
+    validations:
+      required: true
+  - type: input
+    id: size
+    attributes:
+      label: Approximate number of members
+  - type: input
+    id: website
+    attributes:
+      label: Public website
+  - type: textarea
+    id: needs
+    attributes:
+      label: What would you need from Purge?
+      description: e.g. a recommended filter, a welcome message, materials to share, translations, bulk partner setup.
