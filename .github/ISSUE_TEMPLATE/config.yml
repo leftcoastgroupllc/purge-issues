@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Found a way around the filter? Report it privately
+    url: https://github.com/leftcoastgroupllc/purge-issues/security/advisories/new
+    about: Please don't post bypasses publicly. Others depend on the filter while it's fixed.
