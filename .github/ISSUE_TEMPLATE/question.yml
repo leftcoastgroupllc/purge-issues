@@ -1,0 +1,11 @@
+name: Ask a question
+description: How do I…? Is it possible to…?
+title: "[Question] "
+labels: [question]
+body:
+  - type: textarea
+    id: q
+    attributes:
+      label: Your question
+    validations:
+      required: true
